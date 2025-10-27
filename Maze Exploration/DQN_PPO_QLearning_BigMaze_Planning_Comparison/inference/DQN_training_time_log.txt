@@ -1,0 +1,10 @@
+DQN Training Time Log
+====================
+Start Time: 2025-10-27 11:25:28
+End Time: 2025-10-27 12:26:54
+Total Training Time: 01:01:10
+Total Training Time (seconds): 3670.56
+Total Timesteps: 2,000,000
+Total Episodes: 4002
+Mean Reward: -247.80 ± 0.00
+Success: step_taken

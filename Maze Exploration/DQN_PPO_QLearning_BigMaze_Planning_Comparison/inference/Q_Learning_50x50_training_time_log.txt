@@ -1,0 +1,12 @@
+Q-Learning Training Time Log
+==========================
+Start Time: 2025-10-26 22:08:54
+End Time: 2025-10-26 22:09:04
+Total Training Time: 00:00:08
+Total Training Time (seconds): 8.16
+Total Episodes: 10,000
+Mean Reward: -7.54 ± 60.25
+Success Rate: 0.983
+Q-table States: 1,486
+Optimal Path Length: 101 steps
+Final Epsilon: 0.009995

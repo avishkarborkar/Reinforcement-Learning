@@ -1,0 +1,10 @@
+PPO Training Time Log
+====================
+Start Time: 2025-10-25 21:43:18
+End Time: 2025-10-25 22:09:53
+Total Training Time: 00:26:27
+Total Training Time (seconds): 1587.67
+Total Timesteps: 2,000,000
+Total Episodes: 8423
+Mean Reward: 5.15 ± 0.00
+Success: Goal Reached
